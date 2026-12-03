@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="ශ්‍රී ලංකාවේ හරිත තේ වගා කඳුකරය">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b2d1d"/>
+      <stop offset="50%" stop-color="#174d32"/>
+      <stop offset="100%" stop-color="#276b45"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="68%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#f7d683" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#c8963e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0c3522" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f6340"/>
+      <stop offset="100%" stop-color="#0e3823"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e7d4b"/>
+      <stop offset="100%" stop-color="#103f27"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c9354"/>
+      <stop offset="100%" stop-color="#0b2e1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="760" fill="url(#dawnSky)"/>
+  <rect width="1600" height="760" fill="url(#sunGlow)"/>
+  <!-- Distant Mist Hills -->
+  <path d="M0 360 Q280 250 620 330 T1240 290 T1600 340 L1600 760 L0 760 Z" fill="url(#hillBack)" opacity="0.72"/>
+  <!-- Mid Terraced Tea Hills -->
+  <path d="M0 440 Q360 340 760 430 T1600 380 L1600 760 L0 760 Z" fill="url(#hillMid)" opacity="0.88"/>
+  <path d="M0 485 Q420 405 840 475 T1600 445" fill="none" stroke="#53aa66" stroke-width="3" opacity="0.3"/>
+  <path d="M0 530 Q440 455 880 520 T1600 495" fill="none" stroke="#53aa66" stroke-width="3" opacity="0.28"/>
+  <!-- Foreground Tea Canopy -->
+  <path d="M0 560 Q320 490 700 560 T1600 520 L1600 760 L0 760 Z" fill="url(#hillFront)"/>
+  <path d="M0 615 Q380 555 760 620 T1600 585" fill="none" stroke="#7fd17c" stroke-width="4" opacity="0.25"/>
+  <path d="M0 675 Q410 620 820 680 T1600 650" fill="none" stroke="#7fd17c" stroke-width="4" opacity="0.22"/>
+</svg>

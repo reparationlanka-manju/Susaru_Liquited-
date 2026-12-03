@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" role="img" aria-labelledby="title desc">
+  <title id="title">වර්මිකොම්පෝස්ට් සහ වර්මිවොෂ් නිෂ්පාදන විද්‍යාත්මක ක්‍රියාවලිය</title>
+  <desc id="desc">Biological vermicomposting layers: organic mulch, Eisenia fetida earthworms, nutrient-rich humus castings, beneficial microbes, and pure liquid Vermiwash extraction.</desc>
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f5ee"/>
+      <stop offset="100%" stop-color="#f8fbf9"/>
+    </linearGradient>
+    <linearGradient id="tankGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a4731"/>
+      <stop offset="50%" stop-color="#245e41"/>
+      <stop offset="100%" stop-color="#163c29"/>
+    </linearGradient>
+    <linearGradient id="amberLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a4e12"/>
+      <stop offset="100%" stop-color="#4d2e07"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0c3522" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="920" height="620" rx="24" fill="url(#skyGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="24" width="864" height="66" rx="14" fill="#0c3522"/>
+  <text x="460" y="53" text-anchor="middle" fill="#e5be6e" font-family="Noto Sans Sinhala, sans-serif" font-size="21" font-weight="800">වර්මිකොම්පෝස්ට් (Vermicompost) හා වර්මිවොෂ් (Vermiwash) ජෛව විද්‍යාත්මක ක්‍රියාවලිය</text>
+  <text x="460" y="76" text-anchor="middle" fill="#dcebe2" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Synergistic Bio-Conversion by Epigeic Earthworms (Eisenia fetida) &amp; Aerobic Microflora</text>
+
+  <!-- Main Cross-Section Unit -->
+  <g filter="url(#softShadow)">
+    <rect x="64" y="122" width="440" height="398" rx="18" fill="#ffffff" stroke="#154e33" stroke-width="4"/>
+  </g>
+
+  <!-- Water Sprinkle at Top -->
+  <g>
+    <path d="M165 112 L405 112" stroke="#2f7d95" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="200" cy="134" r="4" fill="#46a3c0"/>
+    <circle cx="240" cy="139" r="3.5" fill="#46a3c0"/>
+    <circle cx="285" cy="133" r="4" fill="#46a3c0"/>
+    <circle cx="330" cy="138" r="3.5" fill="#46a3c0"/>
+    <circle cx="370" cy="134" r="4" fill="#46a3c0"/>
+    <text x="285" y="104" text-anchor="middle" fill="#1d657d" font-family="Noto Sans Sinhala, sans-serif" font-size="13" font-weight="700">ක්ලෝරීන් රහිත ජලය බිංදු ලෙස ඉසීම (Slow Percolation)</text>
+  </g>
+
+  <!-- Layer 1: Organic Bedding & Earthworms -->
+  <rect x="78" y="150" width="412" height="104" rx="10" fill="#5c4028"/>
+  <!-- Worm illustrations -->
+  <path d="M120 190 C145 176, 170 205, 198 188" fill="none" stroke="#d97559" stroke-width="6" stroke-linecap="round"/>
+  <path d="M245 212 C270 198, 295 224, 325 206" fill="none" stroke="#e08266" stroke-width="6" stroke-linecap="round"/>
+  <path d="M355 182 C382 170, 408 196, 438 180" fill="none" stroke="#d97559" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 226 C188 214, 212 238, 240 222" fill="none" stroke="#c86449" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Organic bits -->
+  <circle cx="110" cy="170" r="4" fill="#779649"/>
+  <circle cx="220" cy="175" r="5" fill="#82a34e"/>
+  <circle cx="315" cy="172" r="4" fill="#779649"/>
+  <circle cx="445" cy="222" r="5" fill="#82a34e"/>
+  <text x="284" y="242" text-anchor="middle" fill="#fdf6ec" font-family="Noto Sans Sinhala, sans-serif" font-size="13" font-weight="700">1. කාබනික ද්‍රව්‍ය + පණුවන් (Eisenia fetida) ජීව කලාපය</text>
+
+  <!-- Layer 2: Vermicompost Castings & Microbes -->
+  <rect x="78" y="262" width="412" height="92" rx="10" fill="#3a2819"/>
+  <!-- Granular castings & microbial dots -->
+  <circle cx="115" cy="292" r="5" fill="#23170e"/>
+  <circle cx="165" cy="312" r="6" fill="#523b26"/>
+  <circle cx="225" cy="288" r="4.5" fill="#84b86a"/>
+  <circle cx="275" cy="316" r="5" fill="#84b86a"/>
+  <circle cx="345" cy="295" r="6" fill="#523b26"/>
+  <circle cx="405" cy="308" r="4.5" fill="#84b86a"/>
+  <circle cx="450" cy="286" r="5" fill="#23170e"/>
+  <text x="284" y="341" text-anchor="middle" fill="#e5be6e" font-family="Noto Sans Sinhala, sans-serif" font-size="13" font-weight="700">2. පණු මල (Castings), හියුමික් අම්ල හා හිතකර ක්ෂුද්‍රජීවීන්</text>
+
+  <!-- Layer 3: Natural Bio-Filter (Coarse Sand & Pebbles) -->
+  <rect x="78" y="362" width="412" height="66" rx="10" fill="#8b8378"/>
+  <ellipse cx="112" cy="392" rx="14" ry="8" fill="#6b645b"/>
+  <ellipse cx="152" cy="400" rx="12" ry="7" fill="#a8a095"/>
+  <ellipse cx="205" cy="390" rx="15" ry="8" fill="#6b645b"/>
+  <ellipse cx="255" cy="399" rx="13" ry="7" fill="#a8a095"/>
+  <ellipse cx="315" cy="391" rx="14" ry="8" fill="#6b645b"/>
+  <ellipse cx="372" cy="400" rx="12" ry="7" fill="#a8a095"/>
+  <ellipse cx="428" cy="392" rx="15" ry="8" fill="#6b645b"/>
+  <text x="284" y="418" text-anchor="middle" fill="#ffffff" font-family="Noto Sans Sinhala, sans-serif" font-size="12.5" font-weight="700">3. ස්වභාවික වැලි හා බොරළු පෙරහන් ස්ථරය (Natural Bio-Filter)</text>
+
+  <!-- Layer 4: Collected Vermiwash Liquid Chamber -->
+  <rect x="78" y="436" width="412" height="70" rx="10" fill="url(#amberLiquid)"/>
+  <path d="M88 452 Q160 444, 230 452 T370 452 T480 452" fill="none" stroke="#c8963e" stroke-width="2" opacity="0.7"/>
+  <text x="284" y="476" text-anchor="middle" fill="#fff8e8" font-family="Noto Sans Sinhala, sans-serif" font-size="14" font-weight="800">4. පිරිසිදු වර්මිවොෂ් දියර නිස්සාරණය (Pure Vermiwash)</text>
+  <text x="284" y="496" text-anchor="middle" fill="#e5be6e" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="600">Soluble NPK + Zn + Auxins + Cytokinins + Coelomic Mucus</text>
+
+  <!-- Tap & Droplets -->
+  <path d="M504 468 L546 468 L546 488" fill="none" stroke="#154e33" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="546" cy="508" r="5.5" fill="#7a4e12"/>
+  <circle cx="546" cy="528" r="4.5" fill="#7a4e12"/>
+
+  <!-- Right Side Scientific Callout Cards -->
+  <g font-family="Noto Sans Sinhala, sans-serif">
+    <!-- Card 1 -->
+    <rect x="572" y="122" width="318" height="106" rx="14" fill="#ffffff" stroke="#d5e5dc" stroke-width="1.5"/>
+    <circle cx="604" cy="154" r="18" fill="#154e33"/>
+    <text x="604" y="160" text-anchor="middle" fill="#e5be6e" font-size="15" font-weight="800">01</text>
+    <text x="634" y="156" fill="#0c3522" font-size="14.5" font-weight="800">පණු බඩවැල් ජෛව පරිවර්තනය</text>
+    <text x="592" y="184" fill="#3e4c43" font-size="12.2">පණුවන්ගේ ආහාර මාර්ගයේ ඇති හිතකර බැක්ටීරියා</text>
+    <text x="592" y="203" fill="#3e4c43" font-size="12.2">මගින් පෝෂක ශාකයට උරාගත හැකි අයන බවට පත්වේ.</text>
+
+    <!-- Card 2 -->
+    <rect x="572" y="242" width="318" height="106" rx="14" fill="#ffffff" stroke="#d5e5dc" stroke-width="1.5"/>
+    <circle cx="604" cy="274" r="18" fill="#154e33"/>
+    <text x="604" y="280" text-anchor="middle" fill="#e5be6e" font-size="15" font-weight="800">02</text>
+    <text x="634" y="276" fill="#0c3522" font-size="14.5" font-weight="800">ස්වභාවික ශාක හෝමෝන (PGRs)</text>
+    <text x="592" y="304" fill="#3e4c43" font-size="12.2">Auxins (IAA) මගින් මුල් වර්ධනයත්, Cytokinins</text>
+    <text x="592" y="323" fill="#3e4c43" font-size="12.2">මගින් තේ දලු අංකුර (Flush) හටගැනීමත් වේගවත් කරයි.</text>
+
+    <!-- Card 3 -->
+    <rect x="572" y="362" width="318" height="106" rx="14" fill="#ffffff" stroke="#d5e5dc" stroke-width="1.5"/>
+    <circle cx="604" cy="394" r="18" fill="#154e33"/>
+    <text x="604" y="400" text-anchor="middle" fill="#e5be6e" font-size="15" font-weight="800">03</text>
+    <text x="634" y="396" fill="#0c3522" font-size="14.5" font-weight="800">ක්ෂුද්‍ර පෝෂක සහ හියුමික් අම්ල</text>
+    <text x="592" y="424" fill="#3e4c43" font-size="12.2">NPK සමඟ Zn, Fe, Ca, Mg හා Fulvic අම්ල පත්‍ර</text>
+    <text x="592" y="443" fill="#3e4c43" font-size="12.2">පූටිකා (Stomata) හරහා ක්ෂණිකව අවශෝෂණය වේ.</text>
+
+    <!-- Card 4 -->
+    <rect x="572" y="482" width="318" height="96" rx="14" fill="#fbf4e4" stroke="#c8963e" stroke-width="1.5"/>
+    <text x="592" y="510" fill="#0c3522" font-size="14" font-weight="800">විද්‍යාත්මක සටහන: ක්ලෝරීන් රහිත ජලය</text>
+    <text x="592" y="534" fill="#4f3d16" font-size="12.2">වර්මිවොෂ් හි සජීවී හිතකර ක්ෂුද්‍රජීවීන් ආරක්ෂා කිරීමට</text>
+    <text x="592" y="553" fill="#4f3d16" font-size="12.2">සැමවිටම ක්ලෝරීන් රහිත ළිං හෝ වැසි ජලය භාවිතා කරන්න.</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <text x="284" y="554" text-anchor="middle" fill="#154e33" font-family="Noto Sans Sinhala, sans-serif" font-size="13" font-weight="700">100% රසායනික ද්‍රව්‍යවලින් තොර ජෛව පෝෂණ පද්ධතිය</text>
+  <text x="284" y="576" text-anchor="middle" fill="#617066" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">SUSARU Naturals | Scientific Organic Tea Nutrition</text>
+</svg>
